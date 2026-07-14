@@ -1,0 +1,54 @@
+# Exporting and Sharing
+
+shotAI exports your finished guide to several formats, and can produce a shareable package another shotAI user — on Mac or Windows — can import and keep editing.
+
+## Exporting a single project
+
+Open the project and click **Export** in the report toolbar, then pick a format:
+
+| Format | File | Best for |
+|---|---|---|
+| **HTML Document** | `.html` | One self-contained file (images embedded) — easiest to share or open anywhere. |
+| **PDF** | `.pdf` | Print-ready, fixed layout — rendered natively, so it's reliable. |
+| **Markdown** | `.md` (+ images folder) | Wikis, repos, docs-as-code. |
+| **HTML for Word / Google Docs** | `.html` | Paste into Word or Google Docs and let them format it. |
+
+There's no native Word (`.docx`) or PowerPoint (`.pptx`) export on macOS. To land your guide in Word or Google Docs, choose **HTML for Word / Google Docs** and paste the result in — it's semantic HTML those apps format cleanly.
+
+Exports are written to the project's own **`export/`** folder, and shotAI reveals the file in **Finder** when it's done. Exporting the same format again creates a new, numbered file rather than overwriting the previous one.
+
+### The document footer
+
+Every exported document is footed with **"Created on \<date\>"**. If you set **Your name** in **Settings → Appearance** and enable **"Include my name in exported documents"**, it reads **"Created on \<date\> by \<your name\>"** instead.
+
+### Redaction & exports
+
+Exports always use the **redaction-baked** copy of each screenshot. If a step has an unbaked redaction or crop, shotAI refuses to export it rather than risk leaking the original — re-open that step and **Save** to bake it. See [[Editing and Annotating]].
+
+## Bulk export (several projects at once)
+
+On the Home screen you can select multiple projects and export them together — see [[Managing Projects]]. You pick one format, and each selected project is exported into its own `export/` folder.
+
+## Shareable packages (round-trip)
+
+A **package** is a `.zip` that bundles a whole project so **someone else with shotAI can import it and keep editing** — unlike the document exports above, which are final output. Packages round-trip between the Mac and Windows apps.
+
+### Export a package
+
+From the report toolbar's **Export** menu (or **File → Export**), open **shotAI Package (.zip)** and choose how screenshots are included:
+
+- **Safe (default, safest):** each screenshot is collapsed to its redaction-baked render, and annotations/crops are cleared. Originals **never leave your machine**; redactions are permanent in the shared copy.
+- **Full (opt-in):** ships the original screenshots plus baked renders so the recipient can fully re-edit — which means **redactions are recoverable**. Only use this with people you trust with the raw captures. shotAI warns you before choosing it.
+
+### Import a package
+
+Two ways:
+
+- Home screen → **Import Package…**.
+- Menu bar → **File → Import shotAI Package…**.
+
+The imported package becomes a **new project** (with a fresh identity, so it never collides with the sender's). shotAI validates the package as untrusted input on the way in.
+
+---
+
+**Next:** [[Managing Projects]].

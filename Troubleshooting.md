@@ -1,0 +1,94 @@
+# Troubleshooting
+
+Common issues on macOS and how to fix them.
+
+## "shotAI can't be opened" on first launch
+
+The current release is ad-hoc signed and not yet notarized, so macOS Gatekeeper blocks it the
+first time. Two ways past it:
+
+- **Open Anyway:** double-click shotAI, dismiss the warning, then go to **System Settings →
+  Privacy & Security**, scroll to the message that shotAI was blocked, and click **Open
+  Anyway**. Confirm once more and it launches.
+- **Terminal:** run `xattr -dr com.apple.quarantine /Applications/shotAI.app`, then open the
+  app normally.
+
+You only do this once. A signed + notarized build that opens with no warning is on the
+roadmap. See [[Installation]].
+
+## A permission won't take effect
+
+shotAI needs three macOS permissions — **Screen Recording**, **Accessibility**, and **Input
+Monitoring** — all under **System Settings → Privacy & Security**. If capture isn't working
+after you granted one:
+
+- **Relaunch shotAI.** Most grants only apply after a restart. **Settings → Permissions**
+  shows live status for all three and has a **Relaunch shotAI** button.
+- **Confirm the toggle is actually on** in System Settings (not just present in the list). The
+  first-run wizard deep-links you to the correct pane for each one.
+- **Still stuck? Reset the grant**, then grant again. In Terminal:
+
+| Permission | Reset command |
+| --- | --- |
+| Screen Recording | `tccutil reset ScreenCapture com.armadillon44.shotai` |
+| Accessibility | `tccutil reset Accessibility com.armadillon44.shotai` |
+| Input Monitoring | `tccutil reset ListenEvent com.armadillon44.shotai` |
+
+Then relaunch shotAI and re-grant. See [[Permissions]].
+
+## Nothing was captured / some clicks didn't become steps
+
+- **Screen Recording isn't granted** — no permission, no screenshots. Check **Settings →
+  Permissions**.
+- Make sure you weren't **paused** (the pill shows Pause/Resume).
+- **Clicks on shotAI's own windows** (the pill, the report) are ignored on purpose.
+- Very **rapid double-clicks** are intentionally collapsed into a single step.
+- For a transient surface a click can't be read from (an open menu, a hover state), press
+  **Cmd+Shift+S** to grab the current screen as its own step.
+
+See [[Capturing Steps]].
+
+## My API key won't save
+
+- **Keychain unavailable** — shotAI stores the key in the macOS login Keychain. If it can't be
+  reached, set the `ANTHROPIC_API_KEY` environment variable instead.
+- **A saved key can't be read** — use **Clear key**, then paste and **Save** again.
+- Use **Test key** to confirm the key reaches Anthropic.
+
+See [[Generating SOPs with Claude]].
+
+## "Generate SOP" is disabled
+
+Check, in order:
+
+- **Settings → AI → Enable AI SOP generation** is **on**.
+- A valid **API key** is saved (the status line confirms it) — **Test key** to be sure.
+- The project has at least **one screenshot** step.
+
+## Export refused a step
+
+shotAI **refuses to export — or send to Claude — a step whose redaction or crop hasn't been
+baked** into the flattened image. This is a safety feature so a raw screenshot can never leak.
+Re-open that step in the editor and **Save** to bake it, then export again.
+
+PDF is rendered natively on macOS (CoreText / Core Graphics), so it has no headless-rendering
+problem; if a specific format ever misbehaves, try **HTML** or **Markdown**. See
+[[Exporting and Sharing]].
+
+## Where are my projects and logs?
+
+- **Projects:** the folder shown in **Settings → General** (default `~/shotAI Projects/`).
+  **Reveal in Finder** from there, or from any project's ⋯ menu.
+- **Logs:** **Help → Export shotAI Logs…** writes a recent log to `~/Library/Logs/shotAI/` and
+  reveals it in Finder — attach that when you report a problem.
+- **Settings** live in macOS UserDefaults; the **API key** lives in the Keychain, never in a
+  file.
+
+---
+
+Still stuck? Open an issue on the
+[repository](https://github.com/Armadillon44/shotAI_MacOS) with your macOS version, the shotAI
+version (**shotAI → About shotAI**, or **Settings → General**), an exported log, and what you
+were doing.
+
+**Next:** [[FAQ]]

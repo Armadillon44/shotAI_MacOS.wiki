@@ -1,0 +1,64 @@
+# Editing and Annotating
+
+After you capture, the project opens in the **report view** — your steps as a scrollable list. This page covers editing the steps themselves and the per-screenshot **image editor**, including **redaction**.
+
+## The report view
+
+Each captured step shows its screenshot with a **click marker**, a **caption**, and an **instruction** — shot steps have a caption and an instruction only; there's no separate per-step note field. From here you can:
+
+- **Edit text inline** — click a caption or instruction and type. **Reorder** steps by dragging the grip on the left rail, or use **Move up** / **Move down** in a step's **⋯** ("Step actions") menu.
+- **Delete** a step from its **⋯** menu, and **zoom** a step's image right in the report (report zoom is just for viewing — it doesn't change the exported image).
+- **Merge** a step into the next one from the **⋯** menu — handy when a right-click opened a menu and the following step captured the selection. shotAI even suggests it when it spots that pattern.
+- **Add content between steps** using the hover **＋** ("Insert a step here"):
+  - a **Text block** or an **Image…** (insert a PNG or JPEG as a step),
+  - a **callout** — **Note**, **Caution**, or **Warning**,
+  - **Capture steps…** — record more steps starting at that spot: pick a capture mode, click through the steps as usual, and they're spliced into the report in order (see [[Capturing Steps]]),
+  - a one-shot **Screenshot** inserted with **no click** — **Capture the screen…**, **Capture a window…**, or **Capture area…** (shotAI hides its own windows for the grab).
+
+  New steps renumber automatically.
+- **Edit the overview** — the SOP's lead-in paragraph. Write your own or edit the one Claude generates (see [[Generating SOPs with Claude]]).
+- **Open a screenshot in the image editor** — click **Edit** next to a caption to annotate, crop, or redact.
+
+### Callouts
+
+A **callout** is a highlighted box for something that isn't a numbered step — a **note**, **caution**, or **warning**. Callouts render **un-numbered** (they're annotations, not steps) and carry through to every export. To convert an existing text step, open its **⋯** menu: **Convert to callout** → Note / Caution / Warning, or **Convert to plain text**. Because callouts aren't counted, converting renumbers the remaining steps automatically — in the report and every export.
+
+## The image editor
+
+Click **Edit** on a step to open its screenshot. The tools, on a vertical rail down the left:
+
+| Tool | What it does |
+| --- | --- |
+| **Select** | Pick, move, resize, or delete an existing annotation. |
+| **Box** | Outline a region. |
+| **Arrow** | Point at what matters. |
+| **Redact** | Hide a sensitive region — as a blur or a solid box (see below). |
+| **Step Number** | Drop a numbered badge on the image. |
+| **Marker** | Emphasize where to click — the captured click marker is itself editable or removable. |
+| **Text** | Type directly on the image. |
+| **Crop** | Trim the screenshot to the relevant area. |
+
+Set **color** and **size** for the active tool in the edit bar. A canvas **Zoom** control at the base of the tool rail scales only the view — it doesn't change the exported image. When you **Save**, shotAI writes a **flattened** copy of the image with your annotations, redactions, and crop **baked in** — that flattened copy is what the report, every export, and any Claude request use.
+
+Reopen a step later and your crop, annotations, and redactions are preserved for further editing.
+
+## Redaction (hiding sensitive information)
+
+Redaction is a first-class, **safe-by-design** feature.
+
+### How to redact
+
+1. Click **Edit** to open the screenshot.
+2. Choose **Redact** and draw over each sensitive region (names, emails, tokens, account numbers, etc.). Pick **Blur** or **Black box** for the style in the edit bar.
+3. **Save** the step.
+
+### Why it's safe
+
+- Redactions are **baked into the flattened image** the moment you save. The report, every export, and any Claude request use that baked copy — **the original pixels never leave your Mac**.
+- The export/send path is **fail-closed**: if a step has a redaction (or crop) that hasn't been baked yet, shotAI **refuses** to export or send that step rather than risk emitting the raw screenshot. If an export ever reports a refused step, re-open it and **Save** to bake it (see [[Exporting and Sharing]]).
+
+> Redaction is baked into the flattened image as permanent pixels. Treat it like a permanent black bar for sharing — always confirm the redacted copy looks right before you distribute it.
+
+---
+
+**Next:** [[Generating SOPs with Claude]] or [[Exporting and Sharing]].
