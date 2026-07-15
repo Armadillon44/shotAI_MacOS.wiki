@@ -15,7 +15,16 @@ Open the project and click **Export** in the report toolbar, then pick a format:
 
 There's no native Word (`.docx`) or PowerPoint (`.pptx`) export on macOS. To land your guide in Word or Google Docs, choose **HTML for Word / Google Docs** and paste the result in — it's semantic HTML those apps format cleanly.
 
-Exports are written to the project's own **`export/`** folder, and shotAI reveals the file in **Finder** when it's done. Exporting the same format again creates a new, numbered file rather than overwriting the previous one.
+### Choosing where to save
+
+Each export opens a **Save** dialog pre-pointed at the project's own **`export/`** folder with a suggested filename — so you decide per export:
+
+- Click **Save** to drop it in that default `export/` folder (re-exporting the same format there creates a new, numbered file rather than overwriting).
+- Or navigate anywhere else to **Save As** — your Desktop, a shared drive, wherever you like.
+
+shotAI reveals the result in **Finder** when it's done.
+
+**Markdown** produces a `.md` plus a sibling images folder. When you Save As to a custom location, both are wrapped in a single self-contained **`<name>/` folder** so the spot stays tidy (one item, not two); re-exporting there asks before replacing it. In the default `export/` folder they're kept flat.
 
 ### The document footer
 
