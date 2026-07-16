@@ -28,19 +28,19 @@ For **Screen** with multiple displays you'll pick which display; for **Window** 
 
 ## The recording pill
 
-When recording starts, shotAI **hides its own window** (so it never appears in your screenshots) and shows a small, always-on-top floating **pill** that never steals focus from the app you're recording. The pill shows a live **step count** — *"Capturing · 3"* — next to a green dot that pulses while capturing. It has:
+When recording starts, shotAI **hides its own window** (so it never appears in your screenshots) and shows a small, always-on-top floating **pill** that never steals focus from the app you're recording. The pill shows a live **step count** — *"Capturing · 3"* — next to a green dot that pulses while capturing. Beneath it sits a persistent hint — *"Click anything to capture a step · ⇧⌘S"* — because the interaction is otherwise taught only in the main window, which is hidden while you record. It has:
 
-- **Pause / Resume** — temporarily stop capturing, then pick up where you left off. While paused the pill turns amber and reads *"Paused · N"*.
+- **Pause / Resume** — temporarily stop capturing, then pick up where you left off. While paused the pill turns amber, the hint reads *"Paused — press Resume to keep capturing"*, and the count shows *"Paused · N"*.
 - **■ Stop** — finish and open the project.
 - **✕ (discard)** — throw this session's steps away.
 
-Each captured click ticks the **step count** up so you know it registered. If a capture fails, a red **Error** badge appears on the pill (hover it for the full message; click to dismiss) — so a long recording never fails silently.
+Each captured step ticks the **step count** up and flashes a **green ring** around the pill so you know it registered — the pill is your only feedback while the app is hidden. If a capture fails, a red **Error** badge appears on the pill (hover it for the full message; click to dismiss) — so a long recording never fails silently.
 
 > shotAI ignores clicks on its **own** windows (the pill and any shotAI UI), so operating the pill never creates junk steps.
 
-## Manual capture: Cmd+Shift+S
+## Manual capture: ⇧⌘S
 
-Press **Cmd+Shift+S** (⌘⇧S) at any time during recording to capture **on demand, without clicking** — it grabs what's on screen right now, with no click marker. Use this for anything a normal click-capture can't see:
+Press **⇧⌘S** (Shift-Command-S) at any time during recording to capture **on demand, without clicking** — it grabs what's on screen right now, with no click marker. Use this for anything a normal click-capture can't see:
 
 - Menus, the menu bar, Spotlight, or Notification Center — anything that closes the moment you click elsewhere.
 - Hover states and tooltips.
@@ -63,7 +63,7 @@ By default the app window is hidden during capture. If you're **presenting shotA
 ## Tips & gotchas
 
 - **Nothing is captured while paused** — watch the pill for the amber *"Paused · N"*.
-- **For transient UI, use Cmd+Shift+S.** Menus, hover states, and tooltips vanish the instant you click elsewhere — grab them with the hotkey instead of a click.
+- **For transient UI, use ⇧⌘S.** Menus, hover states, and tooltips vanish the instant you click elsewhere — grab them with the hotkey instead of a click.
 - **Auto is best-effort.** For predictable framing, choose Screen, Window, or Area.
 
 ---

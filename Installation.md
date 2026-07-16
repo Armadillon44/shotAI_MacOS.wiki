@@ -13,7 +13,7 @@ shotAI ships as a `.dmg` you drag to your Applications folder — no installer. 
    shotAI-<version>.dmg
    ```
 
-   (for example, `shotAI-1.0.0-rc1.dmg`).
+   (for example, `shotAI-1.0.0-rc3.dmg`).
 
 ## 2. Install
 

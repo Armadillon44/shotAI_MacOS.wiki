@@ -21,7 +21,7 @@ Claude to write the SOP — and that request goes only to Anthropic.
 
 ## Using shotAI
 
-- **[[Capturing Steps]]** — capture modes, what gets recorded, the ⌘⇧S manual-capture hotkey, and tips for tricky surfaces.
+- **[[Capturing Steps]]** — capture modes, what gets recorded, the ⇧⌘S manual-capture hotkey, and tips for tricky surfaces.
 - **[[Editing and Annotating]]** — insert steps (text, image, +Capture, +Screenshot), callouts, arrows, boxes, text, cropping, and **redacting** sensitive info.
 - **[[Generating SOPs with Claude]]** — connect your API key and have Claude write the guide.
 - **[[Exporting and Sharing]]** — HTML, PDF, Markdown, HTML for Word/Docs, and shareable packages.

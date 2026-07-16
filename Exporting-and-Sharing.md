@@ -11,9 +11,11 @@ Open the project and click **Export** in the report toolbar, then pick a format:
 | **HTML Document** | `.html` | One self-contained file (images embedded) — easiest to share or open anywhere. |
 | **PDF** | `.pdf` | Print-ready, fixed layout — rendered natively, so it's reliable. |
 | **Markdown** | `.md` (+ images folder) | Wikis, repos, docs-as-code. |
-| **HTML for Word / Google Docs** | `.html` | Paste into Word or Google Docs and let them format it. |
+| **HTML for Word / Google Docs** | `.html` | Readable on its own (minimal Arial styling) and pastes cleanly into Word or Google Docs. |
 
-There's no native Word (`.docx`) or PowerPoint (`.pptx`) export on macOS. To land your guide in Word or Google Docs, choose **HTML for Word / Google Docs** and paste the result in — it's semantic HTML those apps format cleanly.
+There's no native Word (`.docx`) or PowerPoint (`.pptx`) export on macOS. To land your guide in Word or Google Docs, choose **HTML for Word / Google Docs** and paste the result in — it's semantic HTML with a minimal Arial stylesheet, so it reads well opened on its own and still pastes cleanly.
+
+Every format lays each step out the way you see it in the report — a numbered rail, the screenshot, and its instructions in a step card, with tinted **Note / Caution / Warning** callouts. The HTML and PDF exports carry those step cards directly; Markdown separates each step with a rule so the structure survives there too.
 
 ### Choosing where to save
 
@@ -36,7 +38,7 @@ Exports always use the **redaction-baked** copy of each screenshot. If a step ha
 
 ## Bulk export (several projects at once)
 
-On the Home screen you can select multiple projects and export them together — see [[Managing Projects]]. You pick one format, and each selected project is exported into its own `export/` folder.
+On the Home screen you can select multiple projects and export them together — see [[Managing Projects]]. You pick one format, then choose where everything lands: **each project's own `export/` folder**, or **one folder you pick** (a Save dialog lets you choose or create it). A progress indicator counts **"Exporting N of M…"** as it works, and shotAI opens the destination in **Finder** when it's done.
 
 ## Shareable packages (round-trip)
 

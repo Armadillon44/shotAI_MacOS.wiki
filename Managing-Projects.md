@@ -55,7 +55,9 @@ Tick the **checkbox** on any card and a **bulk-action bar** appears with:
 
 - **Select all** / **Clear** (or press **Esc** to clear).
 - **Archive** (or **Restore**, in the Archive tab).
-- **Export** — pick one format; each selected project exports to its own folder.
+- **Export** — pick one format, then choose where they land: **each project's own
+  `export/` folder** or **one folder you pick**. A progress indicator counts
+  **"Exporting N of M…"** and Finder opens the destination when it's done.
 - **Delete** — removes all selected projects (confirmed first).
 
 ## Archiving (save space without losing projects)

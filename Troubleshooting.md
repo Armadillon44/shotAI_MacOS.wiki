@@ -38,13 +38,15 @@ Then relaunch shotAI and re-grant. See [[Permissions]].
 
 ## Nothing was captured / some clicks didn't become steps
 
+- **Watch for the green ring flash on the pill** — it confirms each step was captured. No
+  flash means the click didn't become a step; the causes below are the usual reasons.
 - **Screen Recording isn't granted** — no permission, no screenshots. Check **Settings →
   Permissions**.
 - Make sure you weren't **paused** (the pill shows Pause/Resume).
 - **Clicks on shotAI's own windows** (the pill, the report) are ignored on purpose.
 - Very **rapid double-clicks** are intentionally collapsed into a single step.
 - For a transient surface a click can't be read from (an open menu, a hover state), press
-  **Cmd+Shift+S** to grab the current screen as its own step.
+  **⇧⌘S** to grab the current screen as its own step.
 
 See [[Capturing Steps]].
 

@@ -1,13 +1,14 @@
 # Editing and Annotating
 
-After you capture, the project opens in the **report view** — your steps as a scrollable list. This page covers editing the steps themselves and the per-screenshot **image editor**, including **redaction**.
+After you capture, the project opens in the **report view** — your steps as a scrollable list, each framed as its own card. This page covers editing the steps themselves and the per-screenshot **image editor**, including **redaction**.
 
 ## The report view
 
 Each captured step shows its screenshot with a **click marker**, a **caption**, and an **instruction** — shot steps have a caption and an instruction only; there's no separate per-step note field. From here you can:
 
+- **Rename the guide** — the project title in the report header is editable in place; click it and type. (Leaving it blank snaps back to the previous title.)
 - **Edit text inline** — click a caption or instruction and type. **Reorder** steps by dragging the grip on the left rail, or use **Move up** / **Move down** in a step's **⋯** ("Step actions") menu.
-- **Delete** a step from its **⋯** menu, and **zoom** a step's image right in the report (report zoom is just for viewing — it doesn't change the exported image).
+- **Delete** a step from its **⋯** menu, and **zoom and pan** a step's image right in the report with the floating controls — drag to pan, use the **+ / −** buttons to zoom (this is just for viewing; it doesn't change the exported image).
 - **Merge** a step into the next one from the **⋯** menu — handy when a right-click opened a menu and the following step captured the selection. shotAI even suggests it when it spots that pattern.
 - **Add content between steps** using the hover **＋** ("Insert a step here"):
   - a **Text block** or an **Image…** (insert a PNG or JPEG as a step),

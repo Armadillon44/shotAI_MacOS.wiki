@@ -21,14 +21,14 @@ Below that is your **project list** (empty on first run), with **Projects** and 
 
 shotAI hides its own window and shows a small always-on-top floating **pill** with a live step count. Now just **do the task** — click through it normally in whatever app you're documenting.
 
-- **Every click becomes a step**: shotAI captures the screen, the active window (app + title), the name of the button or field you clicked (read via the macOS Accessibility API), and a marker where you clicked. The pill's step count ticks up with each capture.
-- Need to capture something a click can't trigger normally — like an open menu or hover state that vanishes the moment you click away? Press **Cmd+Shift+S** to grab the current screen on demand.
+- **Every click becomes a step**: shotAI captures the screen, the active window (app + title), the name of the button or field you clicked (read via the macOS Accessibility API), and a marker where you clicked. The pill's step count ticks up with each capture, and the pill flashes a green ring to confirm each grab.
+- Need to capture something a click can't trigger normally — like an open menu or hover state that vanishes the moment you click away? Press **⇧⌘S** (Shift-Command-S) to grab the current screen on demand.
 
 When you're done, click **■ Stop** on the pill. (Use **❚❚ Pause** to stop capturing temporarily, then **▶ Resume**; or the **✕** to discard the recording.)
 
 ## 2. Review and clean up the steps
 
-shotAI opens the project in the **report view** — your steps as a scrollable list, each with its screenshot, a click marker, a caption, and an instruction.
+shotAI opens the project in the **report view** — your steps as a scrollable list, each framed as its own card with its screenshot, a click marker, a caption, and an instruction.
 
 You can:
 
@@ -53,10 +53,10 @@ Click **Export** and choose a format:
 - **HTML Document** — one self-contained file with images inlined; best for sharing.
 - **PDF** — rendered natively, reliable.
 - **Markdown** — a `.md` file plus a sibling images folder.
-- **HTML for Word / Google Docs** — semantic HTML you paste into Word or Google Docs and let them format.
+- **HTML for Word / Google Docs** — semantic HTML with a minimal Arial stylesheet: readable on its own, and it still pastes cleanly into Word or Google Docs for them to format.
 - **shotAI Package (.zip)** — a package another shotAI user (Mac or Windows) can import and keep editing.
 
-Exports land in the project's **export/** folder and are revealed in **Finder**. See [[Exporting and Sharing]].
+A **Save** dialog opens (pre-pointed at the project's **export/** folder — click **Save** to keep it there, or pick anywhere else for a Save-As); the finished export is then revealed in **Finder**. Every format keeps the report's per-step card layout, so the exported guide reads the same as what you see on screen. See [[Exporting and Sharing]].
 
 ## 5. Find it later
 
