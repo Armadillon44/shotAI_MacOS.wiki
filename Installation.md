@@ -1,6 +1,6 @@
 # Installation
 
-shotAI ships as a `.dmg` you drag to your Applications folder — no installer. The current release candidate isn't notarized yet, so macOS Gatekeeper blocks it the first time; this page walks you through getting past that.
+shotAI ships as a `.dmg` you drag to your Applications folder — no installer. The build isn't notarized yet, so macOS Gatekeeper blocks it the first time; this page walks you through getting past that.
 
 > **Requirements:** macOS 14 (Sonoma) or later, on an Apple Silicon Mac.
 
@@ -13,7 +13,7 @@ shotAI ships as a `.dmg` you drag to your Applications folder — no installer. 
    shotAI-<version>.dmg
    ```
 
-   (for example, `shotAI-1.0.0-rc3.dmg`).
+   (for example, `shotAI-1.0.0.dmg`).
 
 ## 2. Install
 
