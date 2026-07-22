@@ -1,6 +1,6 @@
 # Generating SOPs with Claude
 
-shotAI can hand your captured screenshots and captions to **Claude** (Anthropic) and get back a polished Standard Operating Procedure — an overview, a refined caption and instruction for each step, and optional section headings — applied **in place** to your steps.
+shotAI can hand your captured screenshots and captions to **Claude** (Anthropic) and get back a polished Standard Operating Procedure — an overview, a refined caption and instruction for each step, and optional **section dividers** that group the procedure into phases (un-numbered — they don't become extra numbered steps) — applied **in place** to your steps.
 
 This feature is **optional** and **bring-your-own-key**. Capture, editing, redaction, and export all work with no key at all.
 

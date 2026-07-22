@@ -15,7 +15,9 @@ Open the project and click **Export** in the report toolbar, then pick a format:
 
 There's no native Word (`.docx`) or PowerPoint (`.pptx`) export on macOS. To land your guide in Word or Google Docs, choose **HTML for Word / Google Docs** and paste the result in — it's semantic HTML with a minimal Arial stylesheet, so it reads well opened on its own and still pastes cleanly.
 
-Every format lays each step out the way you see it in the report — a numbered rail, the screenshot, and its instructions in a step card, with tinted **Note / Caution / Warning** callouts. The HTML and PDF exports carry those step cards directly; Markdown separates each step with a rule so the structure survives there too.
+Every format lays each step out the way you see it in the report — a numbered rail, the screenshot, and its instructions in a step card, with tinted **Note / Caution / Warning** callouts. **Section headings** carry through as phase dividers (un-numbered), aligned with the step column. A capture narrower than the column is **centered** so every step reads at a uniform width. The HTML and PDF exports carry those step cards directly; Markdown separates each step with a rule so the structure survives there too.
+
+**HTML for Word / Google Docs** sizes its screenshots to match the styled HTML export, so images come in at the right size when you paste them into Word or Docs rather than at full native resolution.
 
 ### Choosing where to save
 

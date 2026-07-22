@@ -11,7 +11,7 @@ Each captured step shows its screenshot with a **click marker**, a **caption**, 
 - **Delete** a step from its **⋯** menu, and **zoom and pan** a step's image right in the report with the floating controls — drag to pan, use the **+ / −** buttons to zoom (this is just for viewing; it doesn't change the exported image).
 - **Merge** a step into the next one from the **⋯** menu — handy when a right-click opened a menu and the following step captured the selection. shotAI even suggests it when it spots that pattern.
 - **Add content between steps** using the hover **＋** ("Insert a step here"):
-  - a **Text block** or an **Image…** (insert a PNG or JPEG as a step),
+  - a **Text block**, a **Section heading** (a phase divider — see below), or an **Image…** (insert a PNG or JPEG as a step),
   - a **callout** — **Note**, **Caution**, or **Warning**,
   - **Capture steps…** — record more steps starting at that spot: pick a capture mode, click through the steps as usual, and they're spliced into the report in order (see [[Capturing Steps]]),
   - a one-shot **Screenshot** inserted with **no click** — **Capture the screen…**, **Capture a window…**, or **Capture area…** (shotAI hides its own windows for the grab).
@@ -23,6 +23,10 @@ Each captured step shows its screenshot with a **click marker**, a **caption**, 
 ### Callouts
 
 A **callout** is a highlighted box for something that isn't a numbered step — a **note**, **caution**, or **warning**. Callouts render **un-numbered** (they're annotations, not steps) and carry through to every export. To convert an existing text step, open its **⋯** menu: **Convert to callout** → Note / Caution / Warning, or **Convert to plain text**. Because callouts aren't counted, converting renumbers the remaining steps automatically — in the report and every export.
+
+### Section dividers
+
+A **section** marks where a procedure shifts to a new phase — a bold heading (with an optional line of description) shown as a divider rather than a colored box, and **not** a numbered step, so it doesn't consume a step number. Insert one from the hover **＋** menu (**Section heading**) or convert an existing text step from its **⋯** menu (**Convert to section**); convert it back with **Convert to plain text**. Like callouts, a section is un-numbered, so the remaining steps renumber automatically. Sections carry through to every export as a heading. Claude also adds sections on its own to group a long procedure into phases (see [[Generating SOPs with Claude]]).
 
 ## The image editor
 
