@@ -10,7 +10,7 @@ Open the project and click **Export** in the report toolbar, then pick a format:
 |---|---|---|
 | **HTML Document** | `.html` | One self-contained file (images embedded) — easiest to share or open anywhere. |
 | **PDF** | `.pdf` | Print-ready, fixed layout — rendered natively, so it's reliable. |
-| **Markdown** | `.md` (+ images folder) | Wikis, repos, docs-as-code. |
+| **Markdown** | a `<name>/` folder (`.md` + `images/`) | Wikis, repos, docs-as-code. |
 | **HTML for Word / Google Docs** | `.html` | Readable on its own (minimal Arial styling) and pastes cleanly into Word or Google Docs. |
 
 There's no native Word (`.docx`) or PowerPoint (`.pptx`) export on macOS. To land your guide in Word or Google Docs, choose **HTML for Word / Google Docs** and paste the result in — it's semantic HTML with a minimal Arial stylesheet, so it reads well opened on its own and still pastes cleanly.
@@ -28,7 +28,7 @@ Each export opens a **Save** dialog pre-pointed at the project's own **`export/`
 
 shotAI reveals the result in **Finder** when it's done.
 
-**Markdown** produces a `.md` plus a sibling images folder. When you Save As to a custom location, both are wrapped in a single self-contained **`<name>/` folder** so the spot stays tidy (one item, not two); re-exporting there asks before replacing it. In the default `export/` folder they're kept flat.
+**Markdown** always lands as a single self-contained **`<name>/` folder** holding `<name>.md` and its `images/` subfolder — wherever you save it, so the destination stays tidy (one item, not two loose ones) and the folder can be moved or zipped as a unit. In the default `export/` folder, re-exporting creates a new numbered folder (`<name> (1)`) rather than overwriting; when you Save As over an existing export folder, shotAI asks before replacing it. This matches the Windows app.
 
 ### The document footer
 

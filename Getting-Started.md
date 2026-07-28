@@ -52,7 +52,7 @@ Click **Export** and choose a format:
 
 - **HTML Document** — one self-contained file with images inlined; best for sharing.
 - **PDF** — rendered natively, reliable.
-- **Markdown** — a `.md` file plus a sibling images folder.
+- **Markdown** — a self-contained `<name>/` folder holding the `.md` and its `images/`.
 - **HTML for Word / Google Docs** — semantic HTML with a minimal Arial stylesheet: readable on its own, and it still pastes cleanly into Word or Google Docs for them to format.
 - **shotAI Package (.zip)** — a package another shotAI user (Mac or Windows) can import and keep editing.
 
