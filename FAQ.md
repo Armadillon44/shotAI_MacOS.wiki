@@ -14,8 +14,7 @@ redaction is baked in.
 **Is my redaction actually safe?**
 Yes — blurs are baked into a flattened copy of the image before anything is exported or sent,
 and the export/send path is fail-closed (it refuses a step with an unbaked redaction).
-Auto-redact suggestions come from on-device Vision OCR, so nothing leaves your Mac to find
-them. Treat the blur as permanent for sharing, and always eyeball the result.
+Treat the blur as permanent for sharing, and always eyeball the result.
 
 **What does it cost?**
 shotAI is free. Claude SOP generation costs whatever Anthropic charges for the tokens each

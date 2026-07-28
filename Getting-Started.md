@@ -34,7 +34,7 @@ You can:
 
 - **Reorder, retitle, or delete** steps (they renumber automatically).
 - **Insert between steps**: a text step, a **section heading** (a phase divider — not a numbered step), a **callout** (note / caution / warning), an image, **+ Capture** (record more steps from that spot), or **+ Screenshot** (a one-shot grab).
-- Open a screenshot in the **image editor** to draw **arrows, boxes, and text**, adjust the **crop**, or **redact** (blur) anything sensitive. Auto-redact can suggest sensitive regions using on-device text recognition — no network.
+- Open a screenshot in the **image editor** to draw **arrows, boxes, and text**, adjust the **crop**, or **redact** (blur or solid box) anything sensitive.
 
 See [[Editing and Annotating]] for the full editor.
 
