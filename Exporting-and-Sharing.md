@@ -8,7 +8,7 @@ Open the project and click **Export** in the report toolbar, then pick a format:
 
 | Format | File | Best for |
 |---|---|---|
-| **HTML Document** | `.html` | One self-contained file (images embedded) — easiest to share or open anywhere. |
+| **HTML Document** | `.html` | One self-contained file (images embedded) — easiest to share, open anywhere, or paste into a knowledge base. |
 | **PDF** | `.pdf` | Print-ready, fixed layout — rendered natively, so it's reliable. |
 | **Markdown** | a `<name>/` folder (`.md` + `images/`) | Wikis, repos, docs-as-code. |
 | **HTML for Word / Google Docs** | `.html` | Readable on its own (minimal Arial styling) and pastes cleanly into Word or Google Docs. |
@@ -18,6 +18,17 @@ There's no native Word (`.docx`) or PowerPoint (`.pptx`) export on macOS. To lan
 Every format lays each step out the way you see it in the report — a numbered rail, the screenshot, and its instructions in a step card, with tinted **Note / Caution / Warning** callouts. **Section headings** carry through as phase dividers (un-numbered), aligned with the step column. A capture narrower than the column is **centered** so every step reads at a uniform width. The HTML and PDF exports carry those step cards directly; Markdown separates each step with a rule so the structure survives there too.
 
 **HTML for Word / Google Docs** sizes its screenshots to match the styled HTML export, so images come in at the right size when you paste them into Word or Docs rather than at full native resolution.
+
+### Pasting into a knowledge base
+
+The **HTML Document** export is built to survive a copy-paste into a knowledge-base article (tested against Freshservice). Open it in a browser, select all, copy, and paste into the article editor.
+
+Two things make that work, both automatic:
+
+- **Screenshots are resampled to the size they're displayed at and encoded as AVIF**, so a long SOP stays small. A real 9-step guide comes to roughly 0.17 MB instead of 1.4 MB. That matters because KB editors quietly drop images once a pasted document gets too large.
+- **Each step carries its own column width**, so the layout keeps the document's proportions instead of stretching across the full width of the editor.
+
+If you're pasting into **Word or Google Docs** instead, use **HTML for Word / Google Docs** — it stays on PNG, because Word can't display AVIF.
 
 ### Choosing where to save
 

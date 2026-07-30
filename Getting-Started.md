@@ -50,7 +50,7 @@ No key? No problem — write the instructions yourself and still export.
 
 Click **Export** and choose a format:
 
-- **HTML Document** — one self-contained file with images inlined; best for sharing.
+- **HTML Document** — one self-contained file with images inlined; best for sharing, and it pastes cleanly into a knowledge-base article.
 - **PDF** — rendered natively, reliable.
 - **Markdown** — a self-contained `<name>/` folder holding the `.md` and its `images/`.
 - **HTML for Word / Google Docs** — semantic HTML with a minimal Arial stylesheet: readable on its own, and it still pastes cleanly into Word or Google Docs for them to format.
