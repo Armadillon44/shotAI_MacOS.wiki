@@ -13,7 +13,7 @@ shotAI ships as a `.dmg` you drag to your Applications folder — no installer. 
    shotAI-<version>.dmg
    ```
 
-   (for example, `shotAI-1.1.2.dmg`).
+   (for example, `shotAI-1.1.3.dmg`).
 
 ## 2. Install
 
@@ -58,11 +58,29 @@ Your **projects are stored separately from the app**, so updating or uninstallin
 
 ## Updating
 
-Download the newer `shotAI-<version>.dmg` from the Releases page, open it, and drag the new **shotAI.app** onto **Applications**, choosing **Replace** when Finder asks. Your projects and settings are preserved.
+### shotAI tells you when there's a new version
 
-> There is no automatic update yet — check the Releases page for new versions.
+A few seconds after launch, once a day, shotAI checks whether a newer release exists. If there is one, a small **Update to …** notice appears in the Home header. Click it to see the release notes and the download size.
 
-Because these release-candidate builds are ad-hoc signed (no stable Developer ID signature yet), macOS may treat a new build as a different app and reset shotAI's three permissions. If capture stops working afterward, re-grant them in **Settings → Permissions** and relaunch (see [[Permissions]]).
+- **Download** opens the release page in your browser. You install it yourself, exactly as below.
+- **Later** hides the notice until the next launch. **Skip This Version** stops it mentioning that particular version again (undo it with **Show Skipped Version** in **Settings → General**).
+- To switch the check off entirely, turn off **Check for updates automatically** in **Settings → General**. With it off, shotAI makes no update-related network request at all. You can still use **Check Now** or **shotAI ▸ Check for Updates…** whenever you like.
+
+**shotAI never downloads or installs an update on its own.** That's deliberate: an app-downloaded file skips the macOS security check a browser download gets, and self-installing would reset your permissions every single time (see below). Both change once shotAI is notarized.
+
+### Installing the update
+
+Download the newer `shotAI-<version>.dmg`, open it, and drag the new **shotAI.app** onto **Applications**, choosing **Replace** when Finder asks. Your projects and settings are preserved.
+
+### ⚠️ Expect to re-grant permissions after updating
+
+macOS ties each permission to an app's **code signature**, not its name. These builds aren't notarized yet, so **macOS treats every update as a brand-new app and switches Screen Recording, Accessibility and Input Monitoring back off.** It does this silently — nothing warns you, and recording simply stops working.
+
+shotAI detects this. The first time you launch an updated copy, it opens the permissions screen and explains what macOS did and which permissions were reset, so you're not left guessing. Turn them back on and relaunch.
+
+You may also see **two "shotAI" entries** in each System Settings pane. The older one no longer does anything — select it and click the **–** button to remove it.
+
+This stops happening once shotAI ships signed and notarized. See [[Permissions]] for the full walkthrough.
 
 ## Uninstalling
 

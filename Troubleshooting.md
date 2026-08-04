@@ -16,6 +16,25 @@ first time. Two ways past it:
 You only do this once. A signed + notarized build that opens with no warning is on the
 roadmap. See [[Installation]].
 
+## Capture stopped working right after I updated shotAI
+
+This is expected, and it isn't a fault in the app. macOS ties each permission to an app's
+**code signature**, not its name. shotAI isn't notarized yet, so **macOS treats every update as
+a brand-new app and switches Screen Recording, Accessibility and Input Monitoring back off** —
+with no warning. Recording then captures nothing.
+
+shotAI detects this: the first launch after an update opens the permissions screen and says
+which permissions were reset. Turn them back on and relaunch.
+
+If you dismissed that screen, reopen it from **Settings → Permissions**, re-grant the three
+permissions, and click **Relaunch shotAI**.
+
+While you're in System Settings you may see **two "shotAI" rows** in the same pane. The older
+one is orphaned and does nothing — select it and click **–** to remove it, so only the working
+entry remains.
+
+This stops once shotAI ships signed and notarized.
+
 ## A permission won't take effect
 
 shotAI needs three macOS permissions — **Screen Recording**, **Accessibility**, and **Input

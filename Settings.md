@@ -9,8 +9,20 @@ own Save).
 
 ## General
 
-- **shotAI for macOS** — the app name and installed **version** (useful when reporting an issue
-  or checking for updates on [[Installation]]).
+- **shotAI for macOS** — the app name and installed **version** (useful when reporting an issue).
+- **Updates** — shotAI checks **once a day**, a few seconds after launch, whether a newer
+  release exists, and shows a small notice on the Home screen if so. The status line here says
+  whether you're up to date and when it last looked.
+  - **Check Now** — check immediately instead of waiting for the daily check. Works even if the
+    automatic check is switched off.
+  - **Check for updates automatically** — turn the daily check off. With it off, shotAI makes
+    **no** update-related network request at all.
+  - **Show Skipped Version** — appears if you used **Skip This Version** on a notice; brings it back.
+  - shotAI **never downloads or installs an update itself.** **Download** opens the release page
+    in your browser. See [[Installation]] for why, and for what to expect after updating.
+  - The check sends only your IP address and a `shotAI/<version>` user-agent — no account, no
+    cookies, no project data. If your Mac is managed, your IT team can switch this off for
+    everyone with a configuration profile, and the toggle is replaced with a note saying so.
 - **Projects folder** — where shotAI stores every project (screenshots, `project.json`,
   exports). Shown as a path with **Change…** and **Reveal in Finder**. Default:
   `~/shotAI Projects/`. Changing it re-lists projects from the new location; existing projects

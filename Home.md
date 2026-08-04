@@ -8,8 +8,10 @@ instructions, and callouts.
 
 It's a native **Swift/SwiftUI** app, and projects round-trip with the
 [Windows version](https://github.com/Armadillon44/shotAI). Everything is stored and
-processed **on your Mac**. The only time anything leaves your computer is when you ask
-Claude to write the SOP — and that request goes only to Anthropic.
+processed **on your Mac**. Your projects are never uploaded: the only time your content
+leaves your computer is when you ask Claude to write the SOP, and that request goes only
+to Anthropic. (shotAI also asks GitHub once a day whether a newer version exists — that
+sends no data about you or your projects, and you can switch it off in **Settings**.)
 
 ---
 

@@ -8,8 +8,24 @@ bring-your-own (billed to you).
 **Does shotAI send my screenshots anywhere?**
 Only when *you* click **Generate SOP** (and only the redaction-baked screenshots, after a
 review + cost estimate you approve). That request goes only to Anthropic (`api.anthropic.com`).
-Nothing else is uploaded; there's no telemetry. See [[Editing and Annotating]] for how
-redaction is baked in.
+No screenshot or project data is ever uploaded otherwise, and there's no telemetry. See
+[[Editing and Annotating]] for how redaction is baked in.
+
+**Does shotAI make any other network requests?**
+One, and you can turn it off: **once a day it asks GitHub whether a newer version exists**, so
+it can show you an update notice. It sends nothing but your IP address and a `shotAI/<version>`
+user-agent — no account, no cookies, no project data, no identifier. It never downloads or
+installs anything; the Download button opens the release page in your browser. Switch it off in
+**Settings → General → Check for updates automatically**, and shotAI makes no such request at
+all. Managed Macs can have it disabled centrally by IT.
+
+**Why does capture stop working after I update shotAI?**
+Because macOS ties each permission to an app's code signature rather than its name. These builds
+aren't notarized yet, so macOS treats every update as a brand-new app and switches Screen
+Recording, Accessibility and Input Monitoring back off — silently. shotAI now notices and
+explains this on the first launch after an update, and walks you through turning them back on.
+You may also find a leftover duplicate "shotAI" row in System Settings; the old one is dead and
+can be removed with the **–** button. A notarized build will end this. See [[Installation]].
 
 **Is my redaction actually safe?**
 Yes — blurs are baked into a flattened copy of the image before anything is exported or sent,
