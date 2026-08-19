@@ -42,12 +42,20 @@ Controls Claude SOP generation. See [[Generating SOPs with Claude]] for the full
 - **Enable AI SOP generation** *(toggle)* — master on/off. When **off**, no Claude features
   appear anywhere and nothing ever leaves your machine. When on, the controls below become
   active.
-- **Anthropic API key** — a write-only password field with **Save**. Once a key is stored, a
+- **Account** *(only when your organization has configured single sign-on)* — **Sign In**
+  authenticates you with your work account; no API key is involved. Once signed in this shows
+  **Signed in as …**, plus **Check Again** and **Sign Out**. If it says *this account doesn't
+  have access to shotAI's AI features yet*, your **sign-in succeeded** and an administrator
+  needs to grant your account access — see [[Generating SOPs with Claude]].
+- **Advanced ▸ Anthropic API key** — a write-only password field with **Save**. Once a key is stored, a
   **Status** line tells you whether it's **Saved in Keychain** or **Set via
   `ANTHROPIC_API_KEY`** (the environment variable), and **Test key** and **Clear key** buttons
   appear (Clear is hidden for a key coming from the environment). The key is stored in your
   **macOS login Keychain** — never written to a file, never shown back to you, and sent only to
-  `api.anthropic.com`. You can create a key at the Anthropic console.
+  `api.anthropic.com`. You can create a key at the Anthropic console. It sits under
+  **Advanced** because signing in is the normal route where that's available; it stays
+  reachable so it can be used when sign-in itself is broken. **If both are present, the
+  signed-in session is used.**
 - **Model** — the Claude model used. Default **Sonnet 5**.
 - **Tone** — **Professional** (default) **· Friendly · Concise · Detailed**. Each has a
   one-line description of the writing style.

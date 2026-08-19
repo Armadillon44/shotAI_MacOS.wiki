@@ -42,7 +42,7 @@ See [[Editing and Annotating]] for the full editor.
 
 ## 3. (Optional) Let Claude write the SOP
 
-If you've added your Anthropic API key (see [[Generating SOPs with Claude]]), click **Generate SOP**. shotAI shows you exactly which screenshots will be sent and an estimated cost first; you confirm. Claude then writes an overview and per-step instructions **in place**. Don't like it? **Revert AI edits** puts everything back.
+Once shotAI can reach Claude — by **signing in with your work account**, or with your own API key (see [[Generating SOPs with Claude]]) — click **Generate SOP**. shotAI shows you exactly which screenshots will be sent and an estimated cost first; you confirm. Claude then writes an overview and per-step instructions **in place**. Don't like it? **Revert AI edits** puts everything back.
 
 No key? No problem — write the instructions yourself and still export.
 

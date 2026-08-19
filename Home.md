@@ -25,14 +25,14 @@ sends no data about you or your projects, and you can switch it off in **Setting
 
 - **[[Capturing Steps]]** — capture modes, what gets recorded, the ⇧⌘S manual-capture hotkey, and tips for tricky surfaces.
 - **[[Editing and Annotating]]** — insert steps (text, image, +Capture, +Screenshot), callouts, arrows, boxes, text, cropping, and **redacting** sensitive info.
-- **[[Generating SOPs with Claude]]** — connect your API key and have Claude write the guide.
+- **[[Generating SOPs with Claude]]** — sign in (or add an API key) and have Claude write the guide.
 - **[[Exporting and Sharing]]** — HTML, PDF, Markdown, HTML for Word/Docs, and shareable packages.
 - **[[Managing Projects]]** — the home screen: **search**, sort, group, multi-select, and archive.
 
 ## Reference
 
 - **[[Settings]]** — every setting and option, tab by tab.
-- **[[Troubleshooting]]** — Gatekeeper, permissions, the API key, and more.
+- **[[Troubleshooting]]** — Gatekeeper, permissions, sign-in, the API key, and more.
 - **[[FAQ]]**
 
 ---
@@ -54,6 +54,6 @@ steps, optionally let Claude write the instructions, and export.
 | | |
 |---|---|
 | **Platform** | macOS 14.0 (Sonoma) or later · Apple Silicon |
-| **Cost** | Free. Claude SOP generation uses **your own** Anthropic API key (billed per use). Everything else works with no key. |
+| **Cost** | Free. Claude SOP generation runs either on your organization's account (sign in with your work account — nothing to pay personally) or on **your own** Anthropic API key, billed per use. Everything else works without either. |
 | **Privacy** | Local-first. No telemetry. Screenshots never leave your Mac except in an SOP-generation request you approve. |
 | **Latest release** | See the [Releases page](https://github.com/Armadillon44/shotAI_MacOS/releases). |

@@ -1,9 +1,23 @@
 # FAQ
 
 **Do I need an Anthropic API key to use shotAI?**
-No. Capturing, editing, redaction, and every export work with **no key**. A key is only needed
-for the optional Generate SOP feature ([[Generating SOPs with Claude]]), and it's
-bring-your-own (billed to you).
+No. Capturing, editing, redaction, and every export work with **no key at all**.
+
+A credential is only needed for the optional Generate SOP feature
+([[Generating SOPs with Claude]]), and there are two ways to get one. If your organization has
+set up **single sign-on**, you just sign in with your work account — nothing to obtain and
+nothing to pay personally. Otherwise it's bring-your-own-key, billed to you.
+
+**I signed in but shotAI says I don't have access. Did my login fail?**
+No — your sign-in worked. Access to the AI features is granted separately by an administrator,
+so this needs IT rather than another attempt. Retrying, signing out and back in, or changing
+your password will all leave it the same. Ask IT to enable shotAI for your account, then click
+**Check Again** in **Settings → AI → Account**.
+
+**Where is my sign-in stored, and what happens if I don't use shotAI for a while?**
+Only a renewal token is kept, in your macOS Keychain. The working tokens live in memory and
+last minutes. You stay signed in across restarts; after a long gap, a password change, or a new
+security policy, shotAI may ask you to sign in again. That's normal.
 
 **Does shotAI send my screenshots anywhere?**
 Only when *you* click **Generate SOP** (and only the redaction-baked screenshots, after a

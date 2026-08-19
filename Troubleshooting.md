@@ -78,6 +78,21 @@ See [[Capturing Steps]].
 
 See [[Generating SOPs with Claude]].
 
+## I signed in, but shotAI says I don't have access
+
+Your sign-in **worked**. This is not a login problem, and nothing you can do in shotAI will
+change it — retrying, signing out and back in, or resetting your password will all leave it the
+same.
+
+Access to the AI features is granted separately by an administrator. Ask IT to enable shotAI
+for your account, then use **Check Again** in **Settings → AI → Account**.
+
+## Sign-in says my session needs renewing
+
+Click **Sign In** again in **Settings → AI → Account**. This happens normally after a password
+change, when a security policy requires you to re-authenticate, or after a long period of not
+using shotAI. It is not a sign that anything is broken.
+
 ## "Generate SOP" is disabled
 
 Check, in order:

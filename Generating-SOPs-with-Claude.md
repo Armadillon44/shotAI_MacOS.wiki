@@ -2,22 +2,56 @@
 
 shotAI can hand your captured screenshots and captions to **Claude** (Anthropic) and get back a polished Standard Operating Procedure — an overview, a refined caption and instruction for each step, and optional **section dividers** that group the procedure into phases (un-numbered — they don't become extra numbered steps) — applied **in place** to your steps.
 
-This feature is **optional** and **bring-your-own-key**. Capture, editing, redaction, and export all work with no key at all.
+This feature is **optional**. Capture, editing, redaction, and export all work without it.
 
-## 1. Add your Anthropic API key
+## 1. Get access to Claude
 
-1. Open **Settings → AI** (the **shotAI** menu → **Settings…**, or **Cmd+,**).
-2. Turn on **Enable AI SOP generation**.
-3. Paste your key (it looks like `sk-ant-…`) into the **Anthropic API key** field and click **Save**.
+There are two ways, and shotAI uses whichever is available on your Mac. Open **Settings → AI**
+(the **shotAI** menu → **Settings…**, or **Cmd+,**) and turn on **Enable AI SOP generation**.
+
+### Sign in with your work account
+
+If your organization has set this up, an **Account** section appears at the top of
+**Settings → AI**. Click **Sign In**, authenticate in the browser window that opens, and
+you're done. There is **no API key** to obtain, paste, or pay for.
+
+shotAI receives a short-lived token that renews itself in the background and expires on its
+own. Only a renewal token is kept, in your macOS Keychain; nothing long-lived is stored, and
+nothing is written to a file.
+
+You stay signed in across restarts. **Sign Out** ends it, and **Check Again** re-checks your
+access after IT changes something.
+
+> **"This account doesn't have access to shotAI's AI features yet"**
+>
+> Your sign-in **worked** — that message is not a login failure. It means your account hasn't
+> been granted access to the AI features, which only an administrator can do. Ask IT to enable
+> shotAI for your account, then click **Check Again**. Signing out and back in will not change
+> it, and neither will retrying.
+
+### Use your own API key
+
+The path for anyone whose organization hasn't set up sign-in. In **Settings → AI**, expand
+**Advanced** and paste your key (it looks like `sk-ant-…`) into the **Anthropic API key**
+field, then click **Save**.
 
 Where do keys come from?
 
-- Your **organization may provide** a key — paste the one you're given.
-- Otherwise create your own at [console.anthropic.com/settings/keys](https://console.anthropic.com/settings/keys). Usage is billed to that key.
+- Your **organization may provide** one — paste the key you're given.
+- Otherwise create your own at
+  [console.anthropic.com/settings/keys](https://console.anthropic.com/settings/keys). Usage is
+  billed to that key.
 
-The key is stored in your **macOS login Keychain** — never written to a file, never shown back, and never logged. Click **Test key** to confirm it works, or **Clear key** to remove it.
+The key is stored in your **macOS login Keychain** — never written to a file, never shown back,
+and never logged. Click **Test key** to confirm it works, or **Clear key** to remove it.
 
-Prefer not to save it in-app? Set the **`ANTHROPIC_API_KEY`** environment variable instead. When shotAI reads the key from there, the status shows *Set via ANTHROPIC_API_KEY* and there's no **Clear key** button — you manage the variable yourself.
+Prefer not to save it in-app? Set the **`ANTHROPIC_API_KEY`** environment variable instead.
+When shotAI reads the key from there, the status shows *Set via ANTHROPIC_API_KEY* and there's
+no **Clear key** button — you manage the variable yourself.
+
+> The key lives under **Advanced** because signing in is the normal route where it's available,
+> not because keys are going away. It's deliberately kept reachable so it can be used when
+> sign-in itself is the thing that's broken. **If you have both, the signed-in session is used.**
 
 ## 2. Tune the output (optional)
 
