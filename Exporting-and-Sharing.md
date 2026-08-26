@@ -19,6 +19,14 @@ Every format lays each step out the way you see it in the report — a numbered 
 
 **HTML for Word / Google Docs** sizes its screenshots to match the styled HTML export, so images come in at the right size when you paste them into Word or Docs rather than at full native resolution.
 
+### Document size
+
+Every export honors the project's **document size** (65–125%, set with the slider in the report toolbar — see [[Editing and Annotating]]). The report and the exports render at the *same* width, so the guide you send matches the one you were looking at.
+
+**PDF is the exception:** it scales down but not up. Its page width is fixed, so there's nothing above 100% for it to grow into — a project set to 125% exports a PDF at 100%.
+
+Because the size lives in the project rather than in your settings, it also travels inside a `.zip` package and round-trips with the Windows app.
+
 ### Pasting into a knowledge base
 
 The **HTML Document** export is built to survive a copy-paste into a knowledge-base article (tested against Freshservice). Open it in a browser, select all, copy, and paste into the article editor.

@@ -9,6 +9,7 @@ Each captured step shows its screenshot with a **click marker**, a **caption**, 
 - **Rename the guide** — the project title in the report header is editable in place; click it and type. (Leaving it blank snaps back to the previous title.)
 - **Edit text inline** — click a caption or instruction and type. **Reorder** steps by dragging the grip on the left rail, or use **Move up** / **Move down** in a step's **⋯** ("Step actions") menu.
 - **Delete** a step from its **⋯** menu, and **zoom and pan** a step's image right in the report with the floating controls — drag to pan, use the **+ / −** buttons to zoom (this is just for viewing; it doesn't change the exported image).
+- **Set the document size** — scale the whole guide between 65% and 125% with the toolbar slider (see below). Unlike per-step zoom, this *does* change what you export.
 - **Merge** a step into the next one from the **⋯** menu — handy when a right-click opened a menu and the following step captured the selection. shotAI even suggests it when it spots that pattern.
 - **Add content between steps** using the hover **＋** ("Insert a step here"):
   - a **Text block**, a **Section heading** (a phase divider — see below), or an **Image…** (insert a PNG or JPEG as a step),
@@ -19,6 +20,34 @@ Each captured step shows its screenshot with a **click marker**, a **caption**, 
   New steps renumber automatically.
 - **Edit the overview** — the SOP's lead-in paragraph. Write your own or edit the one Claude generates (see [[Generating SOPs with Claude]]).
 - **Open a screenshot in the image editor** — click **Edit** next to a caption to annotate, crop, or redact.
+
+### Document size
+
+Screenshots in a step card render at a fixed width. That width is right for most captures,
+but a dense screen full of small text comes out cramped, and a narrow dialog leaves the
+space around it empty.
+
+**Document size** — the slider in the report toolbar — scales the whole guide between **65%
+and 125%**, in 5% steps. Three ways to set it:
+
+- **Drag the slider.** The report re-renders as you drag and the size is saved when you let go.
+- **Type a percentage** in the box beside it, then press **Return**. Values are snapped to
+  the nearest 5% (type `83` and you get 85%) and clamped to the 65–125% range. **Escape**
+  abandons what you typed. The box takes 2 or 3 digits; select or delete the value first,
+  the same as any text field.
+- **Nudge it** with the **↑ / ↓** arrow buttons, or the ↑ / ↓ keys while the box has focus.
+  These apply immediately.
+
+The size is **per project**, not a global preference — a procedure that needs the extra room
+keeps it, and everything else stays at 100%. It's stored in the project itself, so it travels
+with a `.zip` package and round-trips with the Windows app.
+
+The report and **every export use the same width**, so what you see on screen is what you
+send. The one exception is **PDF**, which scales down but not up: its page width is fixed, so
+there's nothing above 100% to grow into.
+
+Only the document width scales — text size and card chrome stay put, which is what keeps a
+scaled-up guide readable rather than merely bigger.
 
 ### Callouts
 

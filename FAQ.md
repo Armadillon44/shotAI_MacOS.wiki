@@ -1,5 +1,23 @@
 # FAQ
 
+**The screenshots are too small (or too large). Can I change that?**
+Yes — **document size**, the slider in the report toolbar, scales the whole guide from 65% to
+125%. Drag it, type a percentage, or nudge it with the ↑ / ↓ arrows. It's saved per project,
+so a dense procedure can run larger without affecting anything else, and it applies to the
+report and every export alike. See [[Editing and Annotating]].
+
+Don't confuse it with the **+ / −** zoom on an individual step — that only changes how you're
+viewing that one image and never affects an export.
+
+**My exported HTML looks a different size from the report. Why?**
+It shouldn't, as of **1.3.0** — the report and every export now render at exactly the same
+width at every document size. Earlier versions drew the report slightly wider than the export,
+and the gap grew the larger you set the document. If you still see a difference, re-export:
+an export file made by an older version keeps the width it had when it was written.
+
+**PDF is the deliberate exception** — it scales down but not up, because the page width is
+fixed. A project at 125% exports a PDF at 100%.
+
 **Do I need an Anthropic API key to use shotAI?**
 No. Capturing, editing, redaction, and every export work with **no key at all**.
 

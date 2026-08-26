@@ -24,7 +24,7 @@ sends no data about you or your projects, and you can switch it off in **Setting
 ## Using shotAI
 
 - **[[Capturing Steps]]** — capture modes, what gets recorded, the ⇧⌘S manual-capture hotkey, and tips for tricky surfaces.
-- **[[Editing and Annotating]]** — insert steps (text, image, +Capture, +Screenshot), callouts, arrows, boxes, text, cropping, and **redacting** sensitive info.
+- **[[Editing and Annotating]]** — insert steps (text, image, +Capture, +Screenshot), callouts, arrows, boxes, text, cropping, **document size**, and **redacting** sensitive info.
 - **[[Generating SOPs with Claude]]** — sign in (or add an API key) and have Claude write the guide.
 - **[[Exporting and Sharing]]** — HTML, PDF, Markdown, HTML for Word/Docs, and shareable packages.
 - **[[Managing Projects]]** — the home screen: **search**, sort, group, multi-select, and archive.
