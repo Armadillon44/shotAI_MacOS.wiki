@@ -57,6 +57,24 @@ Every exported document is footed with **"Created on \<date\>"**. If you set **Y
 
 Exports always use the **redaction-baked** copy of each screenshot. If a step has an unbaked redaction or crop, shotAI refuses to export it rather than risk leaking the original — re-open that step and **Save** to bake it. See [[Editing and Annotating]].
 
+## What the exports look like *(new in 1.4.0)*
+
+Every styled export renders in the **brand** you're using — HTML, PDF and HTML for Word alike.
+Set it in **Settings ▸ Appearance ▸ Brand**, or pin one project to its own brand with
+**View ▸ Brand** (see [[Managing Projects]]).
+
+Two things worth knowing:
+
+- **Exports are always light.** A dark-background document is unreadable printed and ruinous on
+  toner, so a document takes the brand's light colours whatever appearance the app is in. An
+  export is not a screenshot of the window.
+- **The brand typeface is named, never embedded.** A recipient who has the font sees it;
+  everyone else falls back to a close match. Embedding it would consume most of the size budget
+  a knowledge-base article allows, and the images would silently drop. The **PDF** is the
+  exception: it embeds what it draws with, so it carries the typeface everywhere.
+
+---
+
 ## Bulk export (several projects at once)
 
 On the Home screen you can select multiple projects and export them together — see [[Managing Projects]]. You pick one format, then choose where everything lands: **each project's own `export/` folder**, or **one folder you pick** (a Save dialog lets you choose or create it). A progress indicator counts **"Exporting N of M…"** as it works, and shotAI opens the destination in **Finder** when it's done.

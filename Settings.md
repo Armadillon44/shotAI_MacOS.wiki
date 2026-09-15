@@ -85,9 +85,21 @@ Controls how screenshots are taken while recording. See [[Capturing Steps]].
 
 ## Appearance
 
+Two **independent** settings. A brand is not a light/dark setting: each brand has its own light
+*and* dark palette, so changing one never disturbs the other.
+
 - **Theme** — **System** (default) **· Light · Dark**.
   - **System** follows your macOS light/dark setting and updates live when the OS switches.
   - **Light** / **Dark** force that theme regardless of the OS.
+- **Brand** — **shotAI** (default) **· LFI**. *(new in 1.4.0)*
+  - **shotAI** is the app's own violet identity.
+  - **LFI** is the LaCrosse Footwear corporate look: charcoal and rust, tighter corners, and
+    Archivo as the typeface.
+  - The brand applies to the app, the report **and every export** — HTML, PDF and HTML for
+    Word — so a guide you send out looks like the guide you wrote. Corner rounding and the
+    typeface are part of it, not just colour.
+  - This is *your* preference. A single project can override it — see
+    [[Managing Projects]] — and a project that pins a brand keeps it on any machine.
 - **Your name** *(text)* + **Include my name in exported documents** *(toggle, default off)* —
   set a display name to credit yourself on exports. When the toggle is on, exported documents
   read **"Created on \<date\> by \<your name\>"** instead of just **"Created on \<date\>"**. You

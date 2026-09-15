@@ -84,6 +84,34 @@ chosen window, automatically at launch:
 
 Manual archive and restore always work regardless of this setting.
 
+## Giving one project its own look *(new in 1.4.0)*
+
+A shared procedure shouldn't change appearance depending on who opens it. With a project open,
+**View ▸ Brand** pins it:
+
+| | |
+|---|---|
+| **App Default** | follow your own Appearance setting, and keep following it if you change it |
+| **shotAI** | pin this project to the shotAI brand |
+| **LFI** | pin this project to the LFI brand |
+
+A project you create locally follows your app theme. Once you pin one, it stays pinned: the
+brand is stored in the project, travels inside a shared `.zip` package, and round-trips with
+the Windows app — so the exports reproduce identically on any machine.
+
+**App Default is a real third choice, not a synonym for whichever brand you're using now.**
+Picking it removes the pin so the project follows your preference from then on. Picking a brand
+by name keeps it there even if you switch your own.
+
+Pinning changes the **document**, not the application: the report and its exports follow the
+pin, while the toolbar, Home and Settings stay on your own preference. A project you open
+shouldn't repaint the whole app.
+
+Projects that never pick a brand are untouched — nothing is written to the project file unless
+you actually choose one.
+
+---
+
 ## Importing a shared project
 
 Use the **Import Package…** button on Home, or **File → Import shotAI Package…**, to bring in a
