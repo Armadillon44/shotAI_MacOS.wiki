@@ -101,11 +101,32 @@ Check, in order:
 - A valid **API key** is saved (the status line confirms it) — **Test key** to be sure.
 - The project has at least **one screenshot** step.
 
+## "SOP generation failed"
+
+Fixed in **1.4.1**. If you are on 1.4.0 or earlier, generation could fail in two ways:
+
+- **"Claude returned an incomplete SOP"** — the guide came back with no step instructions.
+- **Only an Overview appeared**, with the steps untouched and no error at all. This one is
+  worse, because it looks like it worked.
+
+Both are fixed. If you see either on **1.4.1 or later**, that is worth reporting — the app now
+writes the reason to the log, and the two causes need different fixes, so please attach it via
+**Help ▸ Export shotAI Logs…**.
+
+An Overview being *absent* is not a failure. Claude is now told to leave it out rather than
+write a filler one, so a project with nothing worth summarising comes back without it.
+
 ## Export refused a step
 
 shotAI **refuses to export — or send to Claude — a step whose redaction or crop hasn't been
 baked** into the flattened image. This is a safety feature so a raw screenshot can never leak.
 Re-open that step in the editor and **Save** to bake it, then export again.
+
+**1.4.1 made this stricter**, so a project that used to export may now refuse. If an annotation
+cannot be read — one written by a newer version, or an edited project file — shotAI now treats
+it as possibly a redaction rather than assuming it is not. Re-opening the step and saving fixes
+it, the same as any other unbaked redaction. Erring this way is deliberate: the alternative is
+sending out a screenshot that was supposed to be covered up.
 
 PDF is rendered natively on macOS (CoreText / Core Graphics), so it has no headless-rendering
 problem; if a specific format ever misbehaves, try **HTML** or **Markdown**. See
